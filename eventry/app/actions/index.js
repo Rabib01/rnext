@@ -8,6 +8,7 @@ import { redirect } from "next/navigation";
 async function registerUser(formData) {
     const user = Object.fromEntries(formData);
     const created = await createUser(user);
+    //  eitar mane registration complete kore login e pathacchi
     redirect("/login");
 }
 
