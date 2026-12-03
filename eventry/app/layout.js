@@ -12,6 +12,7 @@ export const metadata = {
 };
 
 export default async function RootLayout({ children }) {
+  // ekdom app surur hoar somoit amra mongoDb active kortesi jate kore we have the entire data before the app starts
   await dbConnect();
   return (
     <html lang="en">
