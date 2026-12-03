@@ -1,5 +1,7 @@
 "use server";
 
+// server action e explicitly bolte hobe useServer ! 
+
 import { createUser, findUserByCredentials } from "@/db/queries";
 import { redirect } from "next/navigation";
 
