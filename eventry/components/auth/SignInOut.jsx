@@ -8,6 +8,7 @@ const SignInOut = () => {
     const router = useRouter();
 
     const logout = () => {
+        // amra chaina kono user amader context e thakuk logout er somoi ! 
         setAuth(null);
         router.push('/login')
     }
