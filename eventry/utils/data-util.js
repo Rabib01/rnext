@@ -1,5 +1,6 @@
 
 //  to remove the _id and turn it into id
+//  er pore map kora hoise ! 
 export const replaceMongoIdInArray = (array) => {
     const mappedArray = array.map(item => {
       return {
