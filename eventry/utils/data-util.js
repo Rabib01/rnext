@@ -1,3 +1,5 @@
+
+//  to remove the _id and turn it into id
 export const replaceMongoIdInArray = (array) => {
     const mappedArray = array.map(item => {
       return {
