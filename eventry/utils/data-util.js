@@ -4,6 +4,7 @@ export const replaceMongoIdInArray = (array) => {
         id: item._id.toString(),
         ...item
       }
+        // what the fuck is this line used for ? eita pore test korte hobe ! 
     }).map(({_id, ...rest}) => rest);
 
     return mappedArray;
