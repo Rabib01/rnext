@@ -61,4 +61,8 @@ const ActionButtons = ({ eventId, interestedUserIds, fromDetails }) => {
     );
 };
 
+// interested thakle logeed out thakle login page e niye jea interested button render korbo 
+// intereste thakle loggied in thakle directly authId niye interedted button render korbo ! 
+
+
 export default ActionButtons;
