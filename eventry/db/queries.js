@@ -9,6 +9,7 @@ async function getAllEvents() {
 }
 
 async function getEventById(eventId) {
+    // abar ei bocho _id change korte hobe ! 
     const event = await eventModel.findById(eventId).lean();
     return replaceMongoIdInObject(event);
 }
