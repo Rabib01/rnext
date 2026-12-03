@@ -17,6 +17,7 @@ export default async function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={inter.className}>
+    // just make sure that the provider is very high up the tree ! 
         <AuthProvider>
           <Navbar />
           <main className="py-8">
