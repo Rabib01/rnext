@@ -14,6 +14,7 @@ const SignInOut = () => {
 
   return (
     <div>
+        {/* auth jodi pai taile hocche authenticated user, auth jodi na thake then do something else !  */}
         {
             auth ? (
                 <>
